@@ -2,7 +2,7 @@
 
 An astronomy and study companion built with a Raspberry Pi 3B+, a 3.5-inch touchscreen, and an ESP32 button controller. Altean combines a sky map for Düzce, a Pomodoro timer, and a three-track study music player in a 480 × 320 space-themed interface.
 
-![Altean running on the touchscreen](assets/altean-demo.png)
+![Altean running on the touchscreen](assets/altean.gif)
 
 ## Features
 
