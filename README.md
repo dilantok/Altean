@@ -24,6 +24,10 @@ The sky map uses a fixed location and a manually selected viewing direction. It 
 | --- | --- | --- |
 | ![Focus timer](assets/alteantime.jpg) | ![Break timer](assets/alteanbreak.jpg) | ![Study music](assets/alteansong.jpg) |
 
+## ESP32 controller
+
+![ESP32 button controller](assets/esp32.jpg)
+
 ## Hardware and software
 
 - Raspberry Pi 3B+ running Debian Linux and Python 3
