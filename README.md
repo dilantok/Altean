@@ -10,7 +10,7 @@ An astronomy and study companion built with a Raspberry Pi 3B+, a 3.5-inch touch
 - **Study Timer:** 25-minute focus and 5-minute break modes with start, pause, and reset.
 - **Study Music:** select, pause, and skip among three locally stored MP3 files. Playback continues when you visit the timer.
 - **ESP32 controls:** button commands sent to the Pi over USB serial for menu navigation and page controls.
-- **Original art:** the small character displayed in the application is [my own drawing](avatar.png). It is part of the app interface and is intentionally not displayed in this README.
+- **Original art:** the small character displayed in the application is [my own drawing on Pixilart](https://www.pixilart.com/art/avatar-cfr20926662cb3aws3?ft=profile-gallery&ft_id=c28c981aca46076&ft_sort=&ft_search=) ([avatar.png](avatar.png) in this repository). It is part of the app interface and is intentionally not displayed in this README.
 
 The sky map uses a fixed location and a manually selected viewing direction. It does not currently track the physical orientation of the device.
 
